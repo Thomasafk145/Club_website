@@ -1,14 +1,280 @@
-#NavBarR {
-  display: flex;
-  justify-content: space-around;
+/* Global Centering */
+* {
+  box-sizing: border-box;
 }
-#BigRobobotDiv {
+
+body {
+  margin: 0;
+  width: 100%;
+}
+
+#NavBarR {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  background-color: rgb(21, 65, 21);
+  padding: 15px;
+  width: 100%;
+  text-align: center;
 }
+
+#VTitleR {
+  color: white;
+  margin: 0;
+}
+
 #NavPagesR {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+#BigRobobotDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.RobobotDiv {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+}
+
+#RobobotImg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+#RVid {
+  width: 100%;
+  max-width: 754px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: none;
+  border-radius: 12px;
+}
+
+/* Main Page */
+
+.robobots-page {
+  color: white;
+  padding: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Page Headings */
+
+.robobots-page h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  margin-bottom: 20px;
+}
+
+.robobots-page h2 {
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  margin-bottom: 20px;
+}
+
+.robobots-page h3 {
+  font-size: 1.3rem;
+}
+
+/* Hero Section */
+
+.hero {
+  padding: 70px 20px;
+  margin: 20px auto 50px;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.hero h1 {
+  color: #013101;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* About Section */
+
+#about {
+  max-width: 850px;
+  width: 100%;
+  margin: 50px auto;
+  line-height: 1.7;
+}
+
+#about p {
+  font-size: 1.1rem;
+}
+
+/* Activities Section */
+
+#activities {
+  width: 100%;
+  margin: 60px auto;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  width: 100%;
+  margin: 30px auto;
+}
+
+.activity-card {
+  background-color: #252525;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #444;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  border-color: #e63946;
+}
+
+.activity-card h3 {
+  color: #c9cc01;
+  margin-bottom: 10px;
+}
+
+.activity-card p {
+  line-height: 1.6;
+}
+
+/* Join Section */
+
+#join {
+  background-color: #252525;
+  padding: 40px 20px;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  margin: 60px auto 30px;
+}
+
+#join h2 {
+  color: #128b07;
+}
+
+#join p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+#join h3 {
+  margin-top: 25px;
+  line-height: 1.6;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 800px) {
+  .activity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #NavBarR {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 500px) {
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .robobots-page {
+    padding: 10px;
+  }
+
+  .hero {
+    padding: 40px 10px;
+  }
+
+  #RVid {
+    width: 100%;
+  }
+}
+
+/* Center the entire page */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Center navbar content */
+#NavBarR {
+  width: 100%;
+}
+
+/* Center main page content */
+.robobots-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Keep all sections centered */
+.robobots-page section {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* Center robot image */
+#BigRobobotDiv {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Center video */
+.RobobotDiv {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Center activity cards */
+.activity-grid {
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Keep content centered on large monitors */
+@media (min-width: 1200px) {
+  .robobots-page {
+    max-width: 1200px;
+  }
 }
