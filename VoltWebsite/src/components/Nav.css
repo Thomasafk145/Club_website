@@ -1,0 +1,105 @@
+.site-header {
+  width: 100%;
+  background: #173d29;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+  width: 100%;
+  max-width: 1250px;
+  min-height: 85px;
+  margin: 0 auto;
+  padding: 0 35px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: white;
+  line-height: 1;
+}
+
+.brand-name {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand-subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-top: 5px;
+  color: #c5d6c8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: #e4eee6;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s;
+  padding: 10px 0;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #9ccba5;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #9ccba5;
+}
+
+.nav-join {
+  padding: 12px 20px;
+  border: 1px solid #9ccba5;
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.nav-join:hover {
+  background: #9ccba5;
+  color: #173d29;
+}
+
+.nav-join span {
+  margin-left: 8px;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    padding: 18px 15px;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 22px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .nav-join {
+    display: none;
+  }
+}

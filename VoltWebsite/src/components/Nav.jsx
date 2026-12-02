@@ -1,43 +1,26 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
+import "./Nav.css";
+
 function Nav() {
   return (
-    <>
-      <nav>
-        <Link style={{ color: "white", fontSize: "25px" }} to="/">
-          Home |{" "}
-        </Link>
-        <Link style={{ color: "white", fontSize: "25px" }} to="/robobots">
-          Robobots |{" "}
-        </Link>
-        <Link style={{ color: "white", fontSize: "25px" }} to="/drones">
-          Drones{" "}
-        </Link>
-      </nav>
+    <header className="site-header">
+      <nav className="navbar">
+        <NavLink to="/" className="nav-brand">
+          <span className="brand-name">VOLT</span>
+          <span className="brand-subtitle">ENGINEERING</span>
+        </NavLink>
 
-      <div>
-        {/* <button
-          onClick={() => {
-            contextObj.setSport("MLB"); //baseball/mlb
-          }}
-        >
-          MLB
-        </button>
-        <button
-          onClick={() => {
-            contextObj.setSport("NFL");
-          }}
-        >
-          NFL
-        </button>
-        <button
-          onClick={() => {
-            contextObj.setSport("NBA");
-          }}
-        >
-          NBA
-        </button> */}
-      </div>
-    </>
+        <div className="nav-links">
+          <NavLink to="/" end>
+            Home
+          </NavLink>
+
+          <NavLink to="/drones">Drones</NavLink>
+          <NavLink to="/robobots">Robobots</NavLink>
+        </div>
+      </nav>
+    </header>
   );
 }
+
 export default Nav;
