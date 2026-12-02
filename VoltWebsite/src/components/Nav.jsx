@@ -19,10 +19,6 @@ function Nav() {
           <NavLink to="/drones">Drones</NavLink>
           <NavLink to="/robobots">Robobots</NavLink>
         </div>
-
-        <NavLink to="/#HomeJoin" className="nav-contact">
-          Get Involved <span>↗</span>
-        </NavLink>
       </nav>
     </header>
   );
