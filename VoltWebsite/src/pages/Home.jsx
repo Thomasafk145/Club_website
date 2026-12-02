@@ -179,8 +179,8 @@ export default function Home() {
             </div>
             <div>
               <span>WHO CAN JOIN</span>
-              <h3>Grades 11–12</h3>
-              <p>ECTS students</p>
+              <h3>ECTS students</h3>
+              <p>Come try it out</p>
             </div>
             <div>
               <span>LOCATION</span>
