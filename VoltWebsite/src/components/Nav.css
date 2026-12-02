@@ -1,105 +1,139 @@
 .site-header {
   width: 100%;
-  background: #173d29;
+  background: var(--dark-green);
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
 }
 
 .navbar {
-  width: 100%;
-  max-width: 1250px;
-  min-height: 85px;
-  margin: 0 auto;
-  padding: 0 35px;
-
+  max-width: 1400px;
+  min-height: 88px;
+  margin: auto;
+  padding: 0 55px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 30px;
 }
 
 .nav-brand {
   display: flex;
   flex-direction: column;
   text-decoration: none;
-  color: white;
   line-height: 1;
 }
 
 .brand-name {
-  font-size: 32px;
-  font-weight: 800;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: 31px;
+  font-weight: 900;
   letter-spacing: 2px;
 }
 
+.brand-name span {
+  color: var(--light-green);
+}
+
 .brand-subtitle {
-  font-size: 11px;
-  letter-spacing: 4px;
-  margin-top: 5px;
-  color: #c5d6c8;
+  color: #b9c9bb;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-top: 6px;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 42px;
 }
 
 .nav-links a {
-  color: #e4eee6;
+  color: #d5dfd6;
   text-decoration: none;
-  font-size: 15px;
-  font-weight: 500;
+  font-size: 14px;
+  font-weight: 600;
   transition: color 0.2s;
-  padding: 10px 0;
+  padding: 34px 0;
+  border-bottom: 2px solid transparent;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-  color: #9ccba5;
+  color: var(--light-green);
+  border-bottom-color: var(--light-green);
 }
 
-.nav-links a.active {
-  border-bottom: 2px solid #9ccba5;
-}
-
-.nav-join {
-  padding: 12px 20px;
-  border: 1px solid #9ccba5;
-  border-radius: 4px;
+.nav-contact {
+  padding: 13px 19px;
+  border: 1px solid #77947d;
   color: white;
+  font-size: 12px;
+  font-weight: 700;
   text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
+  letter-spacing: 0.5px;
   transition: 0.2s;
 }
 
-.nav-join:hover {
-  background: #9ccba5;
-  color: #173d29;
+.nav-contact:hover {
+  background: var(--light-green);
+  color: var(--dark-green);
 }
 
-.nav-join span {
-  margin-left: 8px;
+.nav-contact span {
+  margin-left: 10px;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 750px) {
   .navbar {
-    padding: 18px 15px;
-    flex-direction: column;
-    gap: 18px;
+    padding: 17px 22px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px 30px;
+  }
+
+  .nav-brand {
+    margin-right: auto;
   }
 
   .nav-links {
-    gap: 22px;
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 35px;
+  }
+
+  .nav-links a {
+    padding: 10px 0;
+  }
+
+  .nav-contact {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 430px) {
+  .navbar {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .brand-name {
+    font-size: 26px;
+  }
+
+  .nav-contact {
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .nav-links {
+    gap: 25px;
   }
 
   .nav-links a {
     font-size: 13px;
-  }
-
-  .nav-join {
-    display: none;
   }
 }

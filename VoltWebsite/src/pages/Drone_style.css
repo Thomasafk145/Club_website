@@ -1,80 +1,246 @@
-body {
-	background-color: #0163b3;
-	display: flex;
-	color: white;
+.drones-page {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
 }
 
-#DroneImg {
-	width: 60%;
-	height: auto;
-	padding-right: 15px;
-	padding-left: 15px;
-	border-radius: 10%;
-	float: left;
+.drone-hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(10, 35, 22, 0.96), rgba(10, 35, 22, 0.55)),
+    url("https://bangkokvideorental.com/wp-content/uploads/2023/05/quadcopter-flying-park.jpg")
+      center / cover no-repeat;
 }
 
-.DroneDiv {
-	width: 50%;
-	flex-direction: row;
-	display: flex;
-	align-items: center;
-	padding: 20px;
-	text-align: center;
-	background-color: #004074;
-	border-radius: 20px;
-	margin: 10px;
+.drone-hero-content {
+  width: 100%;
+  max-width: 1350px;
+  margin: auto;
+  padding: 90px 65px;
+}
+.drone-hero .section-label {
+  color: #a5c9aa;
+}
+.drone-hero h1 {
+  color: white;
+  font-size: clamp(48px, 7vw, 85px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+.drone-hero h1 span {
+  color: #a5c9aa;
+}
+.drone-hero p {
+  color: #e0e9e1;
+  max-width: 600px;
+  font-size: 17px;
+  margin-bottom: 35px;
+}
+.drone-button {
+  display: inline-block;
+  padding: 15px 23px;
+  background: #a5c9aa;
+  color: #173d29;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.drone-button:hover {
+  background: white;
 }
 
-#BigDroneDiv {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	width: 100%;
+.drone-intro {
+  max-width: 1300px;
+  margin: auto;
+  padding: 110px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.drone-intro h2 {
+  font-size: clamp(35px, 4vw, 52px);
+  letter-spacing: -1px;
+}
+.drone-intro h2 span {
+  color: #719b79;
+}
+.drone-intro p {
+  font-size: 15px;
+  margin-bottom: 20px;
 }
 
-#NavBar {
-	display: flex;
-	justify-content: space-around;
-	background-color: #35ac35;
-	padding: 10px;
-	width: 100%;
-	box-sizing: border-box;
-	border-radius: 10px;
+.drone-feature {
+  max-width: 1300px;
+  margin: auto;
+  padding: 35px 60px 100px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 80px;
+  align-items: center;
+}
+.drone-feature-image {
+  overflow: hidden;
+  background: #e9eee8;
+}
+.drone-feature-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+.drone-feature-content h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  margin-bottom: 20px;
+}
+.drone-feature-content p {
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+.drone-feature-reverse {
+  grid-template-columns: 0.9fr 1.1fr;
+}
+.drone-feature-reverse .drone-feature-image {
+  order: 2;
+}
+.drone-feature-reverse .drone-feature-content {
+  order: 1;
 }
 
-#VTitle {
-	justify-content: left;
-	display: flex;
-	align-items: left;
+.drone-faa {
+  padding: 100px max(60px, calc((100% - 1180px) / 2));
+  background: #e9eee8;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.drone-faa-content h2 {
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+.drone-faa-content h2 span {
+  color: #719b79;
+}
+.drone-faa-content p {
+  margin-bottom: 18px;
+}
+.drone-faa-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.drone-faa-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
 }
 
-#NavPages {
-	display: flex;
-	justify-content: center;
-	align-items: center;
+.drone-pilot-photo {
+  width: 100%;
+  max-height: 600px;
+  overflow: hidden;
+}
+.drone-pilot-photo img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  display: block;
 }
 
-#body > h1 {
-	text-align: center;
-	margin: 0;
+.division-footer {
+  background: var(--dark-green);
+  padding: 55px 30px;
+  text-align: center;
+  color: white;
+}
+.division-footer h2 {
+  color: white;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+.division-footer h2 span {
+  color: #a5c9aa;
+}
+.division-footer p {
+  color: #aabdaf;
+  font-size: 13px;
+}
+.division-footer div {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin: 30px 0;
+}
+.division-footer a {
+  color: #d4e1d6;
+  text-decoration: none;
+  font-size: 13px;
+}
+.division-footer a:hover {
+  color: #a5c9aa;
+}
+.division-footer small {
+  color: #aabdaf;
+  font-size: 11px;
 }
 
-@media (max-width: 500px) {
-	.DroneDiv {
-		width: 90%;
-		flex-direction: column;
-	}
+@media (max-width: 900px) {
+  .drone-intro,
+  .drone-feature,
+  .drone-feature-reverse,
+  .drone-faa {
+    gap: 40px;
+  }
+  .drone-feature-image img {
+    height: 330px;
+  }
+}
 
-	#NavBar {
-		flex-direction: column;
-		align-items: center;
-	}
-
-	#VTitle {
-		justify-content: center;
-	}
-
-	#DroneImg {
-		width: 90%;
-	}
+@media (max-width: 700px) {
+  .drone-hero {
+    min-height: 540px;
+  }
+  .drone-hero-content {
+    padding: 70px 25px;
+  }
+  .drone-hero h1 {
+    letter-spacing: -1px;
+  }
+  .drone-intro {
+    padding: 75px 25px;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .drone-feature,
+  .drone-feature-reverse {
+    padding: 25px 25px 70px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .drone-feature-reverse .drone-feature-image,
+  .drone-feature-reverse .drone-feature-content {
+    order: initial;
+  }
+  .drone-feature-image img {
+    height: 280px;
+  }
+  .drone-faa {
+    padding: 75px 25px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .drone-faa-image img {
+    max-width: 300px;
+  }
+  .drone-pilot-photo img {
+    height: 350px;
+  }
 }

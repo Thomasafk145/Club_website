@@ -1,280 +1,349 @@
-/* Global Centering */
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  width: 100%;
-}
-
-#NavBarR {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 30px;
-  background-color: rgb(21, 65, 21);
-  padding: 15px;
-  width: 100%;
-  text-align: center;
-}
-
-#VTitleR {
-  color: white;
-  margin: 0;
-}
-
-#NavPagesR {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-#BigRobobotDiv {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  max-width: 900px;
-  margin: 30px auto;
-  padding: 0 15px;
-}
-
-.RobobotDiv {
-  width: 100%;
-  max-width: 900px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 30px auto;
-}
-
-#RobobotImg {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 12px;
-}
-
-#RVid {
-  width: 100%;
-  max-width: 754px;
-  aspect-ratio: 16 / 9;
-  height: auto;
-  border: none;
-  border-radius: 12px;
-}
-
-/* Main Page */
-
 .robobots-page {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+.robobot-hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(10, 35, 22, 0.97), rgba(10, 35, 22, 0.65)),
+    url("https://images.squarespace-cdn.com/content/v1/5d365e89644809000105ce08/db3ed42a-6a5a-4b5f-9e3c-3131bc6dc564/Spoiler-BB2022-ep719-SawBlaze-vs-HUGE-photo-Daniel-Longmire-2925.jpg")
+      center / cover no-repeat;
+}
+.robobot-hero-content {
+  width: 100%;
+  max-width: 1350px;
+  margin: auto;
+  padding: 90px 65px;
+}
+.robobot-hero .section-label {
+  color: #a5c9aa;
+}
+.robobot-hero h1 {
   color: white;
-  padding: 20px;
-  width: 100%;
-  text-align: center;
+  font-size: clamp(48px, 7vw, 85px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+.robobot-hero h1 span {
+  color: #a5c9aa;
+}
+.robobot-hero p {
+  color: #e0e9e1;
+  max-width: 600px;
+  font-size: 17px;
+  margin-bottom: 35px;
+}
+.robobot-button {
+  display: inline-block;
+  padding: 15px 23px;
+  background: #a5c9aa;
+  color: #173d29;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.robobot-button:hover {
+  background: white;
 }
 
-/* Page Headings */
-
-.robobots-page h1 {
-  font-size: clamp(2rem, 5vw, 2.8rem);
+.robobot-intro {
+  max-width: 1300px;
+  margin: auto;
+  padding: 110px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.robobot-intro h2 {
+  font-size: clamp(35px, 4vw, 52px);
+  letter-spacing: -1px;
+}
+.robobot-intro h2 span {
+  color: #719b79;
+}
+.robobot-intro p {
+  font-size: 15px;
   margin-bottom: 20px;
 }
 
-.robobots-page h2 {
-  font-size: clamp(1.6rem, 4vw, 2rem);
+.robobot-showcase {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 60px 90px;
+}
+.robobot-showcase-image {
+  width: 100%;
+  overflow: hidden;
+  background: #e9eee8;
+}
+.robobot-showcase-image img {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+}
+.robobot-showcase-caption {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+.robobot-showcase-caption span {
+  color: #65846b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.robobot-activities {
+  padding: 110px 60px;
+  background: #e9eee8;
+}
+.robobot-section-heading {
+  max-width: 1300px;
+  margin: 0 auto 50px;
+}
+.robobot-section-heading h2,
+.robobot-video-heading h2 {
+  font-size: clamp(32px, 4vw, 48px);
   margin-bottom: 20px;
 }
-
-.robobots-page h3 {
-  font-size: 1.3rem;
+.robobot-section-heading > p,
+.robobot-video-heading > p {
+  max-width: 600px;
 }
-
-/* Hero Section */
-
-.hero {
-  padding: 70px 20px;
-  margin: 20px auto 50px;
-  max-width: 1000px;
-  width: 100%;
-}
-
-.hero h1 {
-  color: #013101;
-}
-
-.hero p {
-  font-size: 1.2rem;
-  max-width: 750px;
-  margin: 0 auto;
-  line-height: 1.7;
-}
-
-/* About Section */
-
-#about {
-  max-width: 850px;
-  width: 100%;
-  margin: 50px auto;
-  line-height: 1.7;
-}
-
-#about p {
-  font-size: 1.1rem;
-}
-
-/* Activities Section */
-
-#activities {
-  width: 100%;
-  margin: 60px auto;
-}
-
 .activity-grid {
+  max-width: 1300px;
+  margin: auto;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
-  max-width: 1100px;
-  width: 100%;
-  margin: 30px auto;
 }
-
 .activity-card {
-  background-color: #252525;
-  padding: 25px 20px;
-  border-radius: 12px;
-  border: 1px solid #444;
-  transition:
-    transform 0.2s,
-    border-color 0.2s;
+  background: white;
+  padding: 35px 25px;
+  min-height: 230px;
+  border-bottom: 3px solid transparent;
+  transition: 0.25s;
 }
-
 .activity-card:hover {
-  transform: translateY(-5px);
-  border-color: #e63946;
+  transform: translateY(-6px);
+  border-bottom-color: #719b79;
 }
-
+.activity-card > span {
+  color: #719b79;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
 .activity-card h3 {
-  color: #c9cc01;
-  margin-bottom: 10px;
+  font-size: 22px;
+  margin: 25px 0 15px;
 }
-
 .activity-card p {
-  line-height: 1.6;
+  font-size: 13px;
 }
 
-/* Join Section */
-
-#join {
-  background-color: #252525;
-  padding: 40px 20px;
-  border-radius: 12px;
-  max-width: 900px;
+.robobot-workshop {
+  max-width: 1300px;
+  margin: auto;
+  padding: 100px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+.robobot-workshop img {
   width: 100%;
-  margin: 60px auto 30px;
+  height: 390px;
+  object-fit: cover;
+}
+.robobot-workshop h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  margin-bottom: 20px;
 }
 
-#join h2 {
-  color: #128b07;
+.robobot-video-section {
+  max-width: 1300px;
+  margin: auto;
+  padding: 90px 60px 110px;
+}
+.robobot-video-heading {
+  margin-bottom: 40px;
+}
+.robobot-video {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  aspect-ratio: 16 / 9;
+  background: #102b1d;
+}
+.robobot-video iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
 }
 
-#join p {
-  font-size: 1.1rem;
-  line-height: 1.7;
+#robobot-join {
+  padding: 110px 35px;
+  background: var(--green);
+  text-align: center;
+}
+#robobot-join .section-label {
+  color: #a5c9aa;
+}
+#robobot-join > h2 {
+  color: white;
+  font-size: clamp(40px, 5vw, 65px);
+  margin-bottom: 25px;
+  letter-spacing: -2px;
+}
+#robobot-join > h2 span {
+  color: #a5c9aa;
+}
+#robobot-join > p {
+  max-width: 600px;
+  margin: 0 auto 55px;
+  color: #d6e3d8;
+}
+.robobot-meeting {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.robobot-meeting > div {
+  padding: 35px 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+.robobot-meeting > div:last-child {
+  border-right: none;
+}
+.robobot-meeting span {
+  color: #a5c9aa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.robobot-meeting h3 {
+  color: white;
+  font-size: 18px;
+  margin: 15px 0 8px;
+}
+.robobot-meeting p {
+  color: #d6e3d8;
+  font-size: 13px;
+}
+.robobot-ending {
+  color: #a5c9aa;
+  margin-top: 55px;
+  font-size: 18px;
+  letter-spacing: 1px;
 }
 
-#join h3 {
-  margin-top: 25px;
-  line-height: 1.6;
+.division-footer {
+  background: var(--dark-green);
+  padding: 55px 30px;
+  text-align: center;
+  color: white;
+}
+.division-footer h2 {
+  color: white;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+.division-footer h2 span {
+  color: #a5c9aa;
+}
+.division-footer p {
+  color: #aabdaf;
+  font-size: 13px;
+}
+.division-footer div {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin: 30px 0;
+}
+.division-footer a {
+  color: #d4e1d6;
+  text-decoration: none;
+  font-size: 13px;
+}
+.division-footer a:hover {
+  color: #a5c9aa;
+}
+.division-footer small {
+  color: #aabdaf;
+  font-size: 11px;
 }
 
-/* Responsive Layout */
-
-@media (max-width: 800px) {
+@media (max-width: 900px) {
   .activity-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  #NavBarR {
-    flex-direction: column;
-    gap: 15px;
+  .robobot-intro {
+    gap: 45px;
   }
 }
-
-@media (max-width: 500px) {
+@media (max-width: 700px) {
+  .robobot-hero {
+    min-height: 540px;
+  }
+  .robobot-hero-content {
+    padding: 70px 25px;
+  }
+  .robobot-hero h1 {
+    letter-spacing: -1px;
+  }
+  .robobot-intro {
+    padding: 75px 25px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .robobot-showcase {
+    padding: 0 25px 70px;
+  }
+  .robobot-activities {
+    padding: 75px 25px;
+  }
   .activity-grid {
     grid-template-columns: 1fr;
   }
-
-  .robobots-page {
-    padding: 10px;
+  .activity-card {
+    min-height: auto;
   }
-
-  .hero {
-    padding: 40px 10px;
+  .robobot-workshop {
+    padding: 70px 25px;
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
-
-  #RVid {
-    width: 100%;
+  .robobot-workshop img {
+    height: 300px;
   }
-}
-
-/* Center the entire page */
-#root {
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-/* Center navbar content */
-#NavBarR {
-  width: 100%;
-}
-
-/* Center main page content */
-.robobots-page {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-/* Keep all sections centered */
-.robobots-page section {
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: center;
-}
-
-/* Center robot image */
-#BigRobobotDiv {
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Center video */
-.RobobotDiv {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Center activity cards */
-.activity-grid {
-  justify-content: center;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Keep content centered on large monitors */
-@media (min-width: 1200px) {
-  .robobots-page {
-    max-width: 1200px;
+  .robobot-video-section {
+    padding: 75px 25px;
+  }
+  #robobot-join {
+    padding: 80px 22px;
+  }
+  .robobot-meeting {
+    grid-template-columns: 1fr;
+  }
+  .robobot-meeting > div {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .robobot-meeting > div:last-child {
+    border-bottom: none;
   }
 }
